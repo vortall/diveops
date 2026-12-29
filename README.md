@@ -1,0 +1,3 @@
+# DiveOps - wypożyczalnia sprzętu nurkowego
+
+DiveOps to katalog sprzętu w małej wypożyczalni nurkowej. Możesz w nim sprawdzić, jakie pianki, jackety, automaty i komputery są w ofercie i ile kosztuje ich wypożyczenie na dzień. Pod spodem działa pełne środowisko DevOps: aplikacja Flask za Nginxem, baza PostgreSQL ze stałym monitoringiem, testy i wdrożenia w GitHub Actions oraz infrastruktura Azure opisana w Bicepie.
